@@ -1,0 +1,21 @@
+{
+    "name": "vitest-browser-bug",
+    "version": "0.0.1",
+    "type": "module",
+    "scripts": {
+        "clean": "rimraf lib",
+        "build": "tsc",
+        "test": "vitest run",
+        "install:browser": "playwright install chromium",
+        "prepare": "run-s install:browser clean build"
+    },
+    "devDependencies": {
+        "@types/node": "^22.15.17",
+        "@vitest/browser": "3.1.3",
+        "npm-run-all": "4.1.5",
+        "playwright": "1.52.0",
+        "rimraf": "6.0.1",
+        "typescript": "5.8.3",
+        "vitest": "3.1.3"
+    }
+}
